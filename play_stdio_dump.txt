@@ -1,0 +1,84 @@
+error: unexpected argument '--seed_type' found
+
+  tip: to pass '--seed_type' as a value, use '-- --seed_type'
+
+Usage: lonecli.exe play <SEED_TYPE> <SEED> <DRAW_STEP>
+
+For more information, try '--help'.
+error: unexpected argument '--seed_type' found
+
+  tip: to pass '--seed_type' as a value, use '-- --seed_type'
+
+Usage: lonecli.exe play <SEED_TYPE> <SEED> <DRAW_STEP>
+
+For more information, try '--help'.
+error: unexpected argument '--seed_type' found
+
+  tip: to pass '--seed_type' as a value, use '-- --seed_type'
+
+Usage: lonecli.exe play <SEED_TYPE> <SEED> <DRAW_STEP>
+
+For more information, try '--help'.
+error: unexpected argument '--seed_type' found
+
+  tip: to pass '--seed_type' as a value, use '-- --seed_type'
+
+Usage: lonecli.exe play <SEED_TYPE> <SEED> <DRAW_STEP>
+
+For more information, try '--help'.
+error: unexpected argument '--seed_type' found
+
+  tip: to pass '--seed_type' as a value, use '-- --seed_type'
+
+Usage: lonecli.exe play <SEED_TYPE> <SEED> <DRAW_STEP>
+
+For more information, try '--help'.
+error: unexpected argument '--seed_type' found
+
+  tip: to pass '--seed_type' as a value, use '-- --seed_type'
+
+Usage: lonecli.exe play <SEED_TYPE> <SEED> <DRAW_STEP>
+
+For more information, try '--help'.
+error: unexpected argument '--seed_type' found
+
+  tip: to pass '--seed_type' as a value, use '-- --seed_type'
+
+Usage: lonecli.exe play <SEED_TYPE> <SEED> <DRAW_STEP>
+
+For more information, try '--help'.
+error: unexpected argument '--seed_type' found
+
+  tip: to pass '--seed_type' as a value, use '-- --seed_type'
+
+Usage: lonecli.exe play <SEED_TYPE> <SEED> <DRAW_STEP>
+
+For more information, try '--help'.
+error: unexpected argument '--seed_type' found
+
+  tip: to pass '--seed_type' as a value, use '-- --seed_type'
+
+Usage: lonecli.exe play <SEED_TYPE> <SEED> <DRAW_STEP>
+
+For more information, try '--help'.
+error: unexpected argument '--seed_type' found
+
+  tip: to pass '--seed_type' as a value, use '-- --seed_type'
+
+Usage: lonecli.exe play <SEED_TYPE> <SEED> <DRAW_STEP>
+
+For more information, try '--help'.
+error: unexpected argument '--seed_type' found
+
+  tip: to pass '--seed_type' as a value, use '-- --seed_type'
+
+Usage: lonecli.exe play <SEED_TYPE> <SEED> <DRAW_STEP>
+
+For more information, try '--help'.
+error: unexpected argument '--seed_type' found
+
+  tip: to pass '--seed_type' as a value, use '-- --seed_type'
+
+Usage: lonecli.exe play <SEED_TYPE> <SEED> <DRAW_STEP>
+
+For more information, try '--help'.

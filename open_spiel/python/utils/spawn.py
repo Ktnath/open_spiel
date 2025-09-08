@@ -1,3 +1,4 @@
+import sys
 # Copyright 2019 DeepMind Technologies Limited
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
@@ -24,7 +25,7 @@ Empty = queue.Empty
 # https://github.com/pytest-dev/pytest-flask/issues/104#issuecomment-577908228
 # and for more details see
 # https://docs.python.org/3/library/multiprocessing.html#contexts-and-start-methods
-multiprocessing.set_start_method("fork")
+multiprocessing.set_start_method("spawn", force=True)
 
 
 # For compatibility so that it works inside Google.
